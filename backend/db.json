@@ -1,0 +1,253 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Du lịch nước ngoài"
+    },
+    {
+      "id": "2",
+      "name": "Du lịch trong nước"
+    },
+    {
+      "id": "3",
+      "name": "Tour cao cấp"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "category": 1,
+      "duration": "4N3Đ",
+      "name": "DUBAI – ABU DHABI 4N4Đ | XA HOA NƠI SA MẠC (KHỞI HÀNH: TẾT ÂM LỊCH 2025)",
+      "tour_code": "DUBAITETEK393",
+      "departure": "TP Hồ Chí Minh",
+      "airline": "Turkmenistan Airlines",
+      "hot": 1,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/10/khu-vuon-miracle-garden-dubai-750x536.jpg",
+      "standard": "Tiêu chuẩn",
+      "departure_dates": [
+        "09-10",
+        "30-10",
+        "13-11",
+        "11-12",
+        "25-12"
+      ],
+      "price": 54990000
+    },
+    {
+      "id": "2",
+      "category": 1,
+      "duration": "7N7Đ",
+      "name": "TRUNG QUỐC 7N7Đ | THƯỢNG HẢI – HÀNG CHÂU – TÔ CHÂU – VÔ TÍCH – TRỊNH CHÂU – BẮC KINH",
+      "tour_code": "TRUNGQUOCCA408",
+      "departure": "TP Hà Nội",
+      "airline": "Air China",
+      "hot": 0,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/03/du-thuyen-kenh-dao-nyhavn-tai-copenhagen-750x500.jpg",
+      "standard": "Tiêu chuẩn",
+      "departure_dates": [
+        "15-10",
+        "05-11",
+        "20-12"
+      ],
+      "price": 22990000
+    },
+    {
+      "id": "3",
+      "category": 1,
+      "duration": "7N6Đ",
+      "name": "TOUR DU LỊCH HOKKAIDO | NIKKO – TOKYO – CHITOSE – NOBORIBETSU – SAPPORO",
+      "tour_code": "HOKKAIDOHN",
+      "departure": "Hà Nội",
+      "airline": "Japan Airlines",
+      "hot": 0,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/03/mieu-thanh-hoang-trung-quoc-750x500.jpg",
+      "standard": "Tiêu Chuẩn",
+      "departure_dates": [
+        "20-10",
+        "01-11",
+        "15-12"
+      ],
+      "price": 49990000
+    },
+    {
+      "id": "4",
+      "category": 1,
+      "duration": "5N4Đ",
+      "name": "THÁI LAN 5N4Đ | HÀ NỘI – BANGKOK – PATTAYA – ĐẢO CORAL – SHOW ALCAZAR – BAIYOKE SKY",
+      "tour_code": "THAILANVJ903",
+      "departure": "Hà Nội",
+      "airline": "Vietjet Air",
+      "hot": 1,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2023/08/thap-namsan-voi-loi-kien-truc-dac-biet-750x500.jpg",
+      "standard": "Tiêu chuẩn",
+      "departure_dates": [
+        "25-10",
+        "12-11",
+        "05-12"
+      ],
+      "price": 14990000
+    },
+    {
+      "id": "5",
+      "category": 2,
+      "duration": "1N",
+      "name": "KHÁM PHÁ CÔN ĐẢO HUYỀN BÍ",
+      "tour_code": "CONDAOHUYENBI",
+      "departure": "TP Hồ Chí Minh",
+      "airline": "Vietnam Airlines",
+      "hot": 0,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/02/chua-nui-mot-con-dao-750x469.jpg",
+      "standard": "Tiết Kiệm",
+      "departure_dates": [
+        "10-10",
+        "30-11",
+        "20-12"
+      ],
+      "price": 1990000
+    },
+    {
+      "id": "6",
+      "category": 2,
+      "duration": "4N3Đ",
+      "name": "BIỂN ĐẢO 4N3Đ | PHÚ QUỐC (Khởi hành mỗi ngày)",
+      "tour_code": "HCMPQ4N3D",
+      "departure": "TP Hồ Chí Minh",
+      "airline": "Vietnam Airlines",
+      "hot": 0,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/01/hong-kieu-trung-quoc.jpeg",
+      "standard": "Tiết Kiệm",
+      "departure_dates": [
+        "Thứ 2",
+        "Thứ 3",
+        "Thứ 4",
+        "Thứ 5",
+        "Thứ 6",
+        "Thứ 7",
+        "Chủ nhật"
+      ],
+      "price": 3290000
+    },
+    {
+      "id": "7",
+      "category": 2,
+      "duration": "3N2Đ",
+      "name": "MIỀN TRUNG 3N2Đ | ĐÀ NẴNG – HỘI AN – RỪNG DỪA BẢY MẪU – BÀ NÀ",
+      "tour_code": "DNBM3N2D",
+      "departure": "TP Hồ Chí Minh",
+      "airline": "Vietnam Airlines",
+      "hot": 1,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/01/pho-co-hoi-an-750x500.jpg",
+      "standard": "Tiết Kiệm",
+      "departure_dates": [
+        "Thứ 4",
+        "Thứ 7"
+      ],
+      "price": 3220000
+    },
+    {
+      "id": "8",
+      "category": 2,
+      "duration": "5N4Đ",
+      "name": "ĐÔNG BẮC 5N4Đ | HÀ NỘI – HÀ GIANG – CAO BẰNG – BẮC KẠN (Khởi hành mỗi thứ 4 tuần thứ 3 của tháng)",
+      "tour_code": "HGCBBC",
+      "departure": "TP Hồ Chí Minh",
+      "airline": "Vietnam Airlines",
+      "hot": 0,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2023/07/cot-co-lung-cu-ha-giang-750x563.png",
+      "standard": "Tiết Kiệm",
+      "departure_dates": [
+        "Thứ 4"
+      ],
+      "price": 8990000
+    },
+    {
+      "id": "9",
+      "category": 3,
+      "duration": "8N7Đ",
+      "name": "TOUR BẮC ÂU 9N8Đ | HÀ NỘI – ĐAN MẠCH – NA UY – THUỴ ĐIỂN – PHẦN LAN",
+      "tour_code": "BACAUHN9N8D",
+      "departure": "Hà Nội",
+      "airline": "Qatar Airways",
+      "hot": 0,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/03/du-thuyen-kenh-dao-nyhavn-tai-copenhagen-750x500.jpg",
+      "standard": "Cao cấp",
+      "departure_dates": [
+        "20-10"
+      ],
+      "price": 78990000
+    },
+    {
+      "id": "10",
+      "category": 3,
+      "duration": "10N9Đ",
+      "name": "TÂY ĐÔNG ÂU 9N8Đ | THỤY SỸ – ĐỨC – ÁO – SÉC",
+      "tour_code": "TAYDONGAUHN9N8D",
+      "departure": "Hà Nội",
+      "airline": "Qatar Airways",
+      "hot": 0,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/08/pho-co-bern-thuy-si-750x480.jpg",
+      "standard": "Cao cấp",
+      "departure_dates": [
+        "12-11",
+        "27-10"
+      ],
+      "price": 70990000
+    },
+    {
+      "id": "11",
+      "category": 3,
+      "duration": "10N9Đ",
+      "name": "TÂY NAM ÂU 10N9Đ | PHÁP – THỤY SỸ – Ý – VATICAN",
+      "tour_code": "TAYNAMAUHN",
+      "departure": "Hà Nội",
+      "airline": "Qatar Airways",
+      "hot": 1,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/01/quang-truong-va-dai-phun-nuoc-trevi.jpg",
+      "standard": "Cao cấp",
+      "departure_dates": [
+        "01-10",
+        "15-11",
+        "05-12"
+      ],
+      "price": 77990000
+    },
+    {
+      "id": "12",
+      "category": 3,
+      "duration": "9N8Đ",
+      "name": "TÂY ÂU 9N8Đ | ĐỨC – HÀ LAN – BỈ – LUXEMBOURG – PHÁP",
+      "tour_code": "CHAUAUHN",
+      "departure": "Hà Nội",
+      "airline": "Vietnam Airlines",
+      "hot": 0,
+      "image": "https://www.luavietours.com/wp/wp-content/uploads/2024/01/cau-hohenzollern-750x500.jpg",
+      "standard": "Cao cấp",
+      "departure_dates": [
+        "05-10",
+        "25-11",
+        "20-12"
+      ],
+      "price": 63990000
+    }
+  ],
+  "user": [
+    {
+      "id": "4d6f",
+      "email": "admin@gmail.com",
+      "password": "$2a$10$n2Ug6GgbHVcNL0t5TaVyv.qbHqea0C6DBJ3Iw16rG3wRKgVAeP.eu"
+    },
+    {
+      "id": "1790",
+      "email": "teo@gmail.com",
+      "password": "$2a$10$KOYT60MH277igS.IFYVNue1QwsLo4xP3iyo.Rv2pW8v1GXazFaRvq"
+    },
+    {
+      "id": "5bd4",
+      "name": "Ngọc Khuyến",
+      "phone": "0352825564",
+      "email": "ngockhuyen2k2@gmail.com",
+      "password": "$2a$10$oi8zyj5L0uNfXVt5D2ibQOk2UlxEt04JPA6zo9Pecz.DfyQn4zZiu"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+/* Container box */
+.ratio {
+    overflow: hidden;  /* Giữ cho ảnh không thoát ra ngoài box */
+    position: relative;
+}
+
+/* Image style */
+.zoom-img {
+    transition: transform 0.3s ease; 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
+
+/* Zoom effect on hover */
+.ratio:hover .zoom-img {
+    transform: scale(1.2);  /* Phóng to ảnh 1.2 lần khi hover */
+}
+
+.cascading-right {
+    margin-right: -50px;
+}
+
+@media (max-width: 991.98px) {
+    .cascading-right {
+    margin-right: 0;
+    }
+}
+.rounded-t-5 {
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+  }
+
+@media (min-width: 992px) {
+.rounded-tr-lg-0 {
+    border-top-right-radius: 0;
+}
+
+.rounded-bl-lg-5 {
+    border-bottom-left-radius: 0.5rem;
+}
+}
